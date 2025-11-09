@@ -1,0 +1,19 @@
+[tool.poetry]
+name = "datapi"
+version = "0.1.0"
+description = "Datapi — lightweight FastAPI starter for data tasks"
+authors = ["Vinay Kambapuram <vinaykumarkambapuram@gmail.com>"]
+readme = "README.md"
+package-mode = false
+
+[tool.poetry.dependencies]
+python = ">=3.9,<4.0"
+fastapi = ">=0.119.1,<0.120.0"
+uvicorn = ">=0.38.0,<0.39.0"
+python-dotenv = ">=1.1.1,<2.0.0"
+pydantic = ">=2.12.3,<3.0.0"
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
